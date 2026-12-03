@@ -1,0 +1,16 @@
+.input {
+  background: transparent;
+  color: var(--md-sys-color-on-surface);
+
+
+  textarea,
+  pre {
+    background: transparent;
+    color: var(--md-sys-color-on-surface);
+    font: 400 0.875rem/1.25rem var(--md-sys-font-code);
+  }
+
+  textarea {
+    outline: none;
+  }
+}
