@@ -6,11 +6,13 @@ A small, fast, browser-based utility for generating ASCII folder structure diagr
 
 - Live preview of your ASCII tree
 - Fancy line-drawing characters (UTF-8) or plain ASCII
-- Optional full paths, trailing slashes, root dot, and emoji (📂/📝)
+- Optional full paths, trailing slashes, root dot, and emoji
+- Customizable folder and file emoji (Icons category in settings)
 - One trailing slash (`name/`) forces a folder; two or more (`name//`) preview with one fewer slash
 - Light / dark / system theme
 - 9 color palettes and 9 Material 3 scheme variants
-- Shareable state via URL and local storage
+- Copy the generated tree to the clipboard
+- State saved locally between visits
 
 ## License
 
